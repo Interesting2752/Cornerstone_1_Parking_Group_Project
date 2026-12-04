@@ -4,7 +4,6 @@ whilst also doing so gradually and proportional to the movement on the joystick
 so that someone could try to park the car using the parking system sensor.
 Hope you enjoy!
 
-Made by Kaitai Chen using code modified from Mostafa El-Zayat
 November 24, 2026
 
 Note: Maximum x is 65535, minimum is roughly 300, neutral is roughly 32200-32300
