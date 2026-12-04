@@ -3,7 +3,6 @@ This code is meant to gauge the distance between an ultrasonic sensor and progre
 in stages based on distance thresholds coded beforehand, with the purpose of warning
 a driver to stop their car in a parking space before they hit the wall.
 
-Modified by Kaitai Chen using code from Sean Peyton Burnett
 October 23, 2026
 """
 
@@ -173,10 +172,10 @@ while True:
     if distance < DISTANCE_THRESHOLD_CM: # Time to stop
         alert_on() # Turn on the alert
         utime.sleep(0.25)
-    elif distance <= DISTANCE_THRESHOLD_CM + 20 and distance > DISTANCE_THRESHOLD_CM + 10: # Time to proceed
+    elif distance <= DISTANCE_THRESHOLD_CM + 25 and distance > DISTANCE_THRESHOLD_CM + 15: # Time to proceed
         alert_proceed() # Set light to be green
         utime.sleep(0.25)
-    elif distance <= DISTANCE_THRESHOLD_CM + 10: # Time to slow down
+    elif distance <= DISTANCE_THRESHOLD_CM + 15: # Time to slow down
         alert_medium() # Set light to be yellow
         utime.sleep(0.25)
     else: # System doesn't detect objects ahead
