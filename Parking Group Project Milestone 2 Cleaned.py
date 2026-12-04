@@ -3,7 +3,6 @@ This code is meant to gauge the distance between an ultrasonic sensor and progre
 in stages based on distance thresholds coded beforehand, with the purpose of warning
 a driver to stop their car in a parking space before they hit the wall.
 
-Modified by Kaitai Chen using code from Sean Peyton Burnett
 October 23, 2026
 """
 
